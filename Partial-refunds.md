@@ -1,4 +1,4 @@
-Since release 1.5.18 the Mollie integration for Shopware 5 supports partial refunds. This enables merchants to refund orderlines, in addition to refunding an amount or the complete order. 
+Since release 1.5.18 the Mollie integration for Shopware 5 supports partial refunds. This enables merchants to refund single items, in addition to refunding an amount or the complete order. 
 
 ## Navigate to single order positions
 1. Open the Orders panel in the backend (Customers > orders)
