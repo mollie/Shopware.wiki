@@ -13,7 +13,7 @@ Shopware can send an e-mail when the payment is refunded. You can turn this on o
 Don't use this setting in combination with another plugin that handles your stock (for example Pickware). This setting is meant for shops where Shopware itself, without any plugins, handles the inventory. When turned on and a payment fails, the capture on the stock is automatically reset.
 
 ### Only create orders at Mollie for Klarna Pay Later
-Mollie has two APIs for creating payments, the Payments API and the Orders API. The Orders API is only required for Klarna Pay Later payments, because Klarna requires more information about the order. You can choose whether you'd like to sync your orders in full detail with Mollie just for orders paid with Klarna Pay Later or for all orders paid through Mollie.
+Mollie has two APIs for creating payments, the Payments API and the Orders API. The Orders API is only required for Klarna Pay Later payments, because Klarna requires more information about the order. You can choose whether you'd like to sync your orders in full detail with Mollie just for orders paid with Klarna Pay Later or for all orders paid through Mollie. For partial refunds make sure this option is off.
 
 ### Order status for shipped orders
 When an order is paid with Klarna Pay Later, the order has to be marked as shipped at Mollie. When the order is shipped, Klarna will ask the customer to pay for their received goods. You can here choose which status the order in Shopware gets after being shipped. Don't use this setting if another plugin (for instance Pickware) handles your shipments.
@@ -35,3 +35,4 @@ Here you can enable Mollie's credit card components, which enables a form in the
 
 ### Enable styling for credit card components
 When using the default theme of Shopware, you can choose to enable styling of the credit card components here. If you've installed custom theme, please ask the creator of this theme, or your agency, to style Mollie components to your liking.
+
