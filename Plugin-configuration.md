@@ -1,7 +1,28 @@
-## Configuration options
+## Plugin Configuration
 
-### API key
-This is where you configure the API key to be used for payments through Mollie. You can use separate keys for each subshop if you'd like. You can find the API keys in your Mollie dashboard under website profiles. To use the plugin in test mode, please set the test API key here.
+There are many things you can configure in this plugin.
+Here is a description about every single configuration option.
+
+
+
+### LIVE API Key
+
+This is where you configure the API key to be used for payments through Mollie when your plugin is in production mode. (NO test mode active).
+
+You can use separate keys for each subshop if you'd like. 
+
+
+
+
+
+### TEST API Key
+
+
+
+### Test Mode
+
+
+
 
 ### Send payment status mail
 Shopware can send send status e-mails for every change in payments. You can turn these e-mails on or off here.
