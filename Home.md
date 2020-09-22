@@ -16,3 +16,5 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 ## Others
 - [Refunds](Refunds)
 
+## Help
+- [Troubleshooting](Troubleshooting)

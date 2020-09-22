@@ -17,4 +17,5 @@ Mollie Plugin
 ## Others
 - [Refunds](Refunds)
 
-
+## Help
+- [Troubleshooting](Troubleshooting)
