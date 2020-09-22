@@ -7,15 +7,15 @@ Mollie Plugin
 [**HOME**](Home)
 
 Installation
-- [Installation](installation.md)
-
+- [Installation](installation)
 
 Configuration
-- [Plugin Configuration](plugin-configuration.md)
+- [Plugin Configuration](plugin-configuration)
 
 Payment Methods
-- [Apple Pay Direct](payments-applepay-direct.md)
+- [Apple Pay Direct](payments-applepay-direct)
 
 Others
-- [Refunds](refunds.md)
+- [Refunds](refunds)
+
 
