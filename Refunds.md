@@ -1,3 +1,4 @@
+## Full Refunds
 You can easily refund a complete order as soon as it has been marked as completed or shipped.
 
 ### Navigate to the orders list
