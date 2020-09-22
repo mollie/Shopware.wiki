@@ -1,18 +1,21 @@
+[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/ext/logo.png">]()
+
 Mollie Plugin
 =====================
 
+
 [**HOME**](Home)
 
-### Installation
+Installation
 - [Installation](installation.md)
 
 
-### Configuration
+Configuration
 - [Plugin Configuration](plugin-configuration.md)
 
-### Payment Methods
+Payment Methods
 - [Apple Pay Direct](payments-applepay-direct.md)
 
-### Others
+Others
 - [Refunds](refunds.md)
 
