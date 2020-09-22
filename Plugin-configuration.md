@@ -8,7 +8,7 @@ Here is a description about every single configuration option.
 
 
 #### LIVE API-Key
-s
+
 This is the API key that is used when in production mode (testing mode disabled).
 You need this is you are in production mode, and also if you want to test Apple Pay Direct.
 
