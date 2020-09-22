@@ -1,7 +1,3 @@
-# Installation
-
-
-
 ### 1. Mollie Account
 
 First you need your own Mollie Account.

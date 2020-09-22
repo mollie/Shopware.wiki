@@ -1,4 +1,3 @@
-# Apple Pay Direct 
 (Plugin 1.6.0 and above)
 
 Apple Pay Direct allows your customers to do a quick checkout on product detail pages or within their carts.

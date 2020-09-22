@@ -1,25 +1,36 @@
-## Plugin Configuration
-
 There are many things you can configure in this plugin.
 Here is a description about every single configuration option.
 
 
 
-### LIVE API Key
+### Authorization
 
-This is where you configure the API key to be used for payments through Mollie when your plugin is in production mode. (NO test mode active).
+
+
+#### LIVE API-Key
+
+This is the API key that is used when in production mode (testing mode disabled).
+You need this is you are in production mode, and also if you want to test Apple Pay Direct.
 
 You can use separate keys for each subshop if you'd like. 
 
 
 
+#### TEST API-Key
+
+This is the API key that is used when testing mode is enabled.
+You need this if you are in testing mode.
 
 
-### TEST API Key
+
+#### Test Mode
+
+This enables or disables the testing mode. If enabled, all payments will be done with the Mollie sandbox/testing environment.
+If disabled (default) your plugin is in production mode and real payments will be done.
 
 
 
-### Test Mode
+### Settings
 
 
 
