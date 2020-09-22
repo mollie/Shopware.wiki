@@ -12,6 +12,7 @@ Mollie Plugin
 - [Plugin Configuration](Plugin-Configuration)
 
 ## Payment Methods
+- [Apple Pay](Apple-Pay)
 - [Apple Pay Direct](Apple-Pay-Direct)
 - [Credit Card](Credit-Card)
 
