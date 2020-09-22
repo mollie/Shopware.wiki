@@ -13,6 +13,7 @@ Mollie Plugin
 
 ## Payment Methods
 - [Apple Pay Direct](Apple-Pay-Direct)
+- [Credit Card](Credit-Card)
 
 ## Others
 - [Refunds](Refunds)

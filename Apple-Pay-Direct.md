@@ -110,4 +110,3 @@ It could be that a payment might not work. You might even get a weird error in y
 This could mean the card that is used for Apple Pay is currently not supported by Mollie due to some encryption methods.
 That might involve cards issued by N26, or other.
 In this case, please contact the Mollie support, they can see what happens.
-ting your plugin to 1.5.18 (or higher)
