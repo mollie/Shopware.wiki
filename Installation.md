@@ -53,5 +53,5 @@ To let the plugin create payment methods, enter either a LIVE or TEST API Key an
 
 If, for any case, the payment methods are not installed, try reinstalling the plugin while still having your API key configured.
 
-Please see our section on [plugin configuration](plugin-configuration.md) for more.
+Please see our section on [plugin configuration](Plugin-Configuration.md) for more.
 
