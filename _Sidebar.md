@@ -10,6 +10,7 @@ Mollie Plugin
 
 ## Configuration
 - [Plugin Configuration](Plugin-Configuration)
+- [Webhooks](Webhooks)
 
 ## Payment Methods
 - [Apple Pay](Apple-Pay)
