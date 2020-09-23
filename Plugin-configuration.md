@@ -68,3 +68,5 @@ Here you can enable Mollie's credit card components, which enables a form in the
 ### Enable styling for credit card components
 When using the default theme of Shopware, you can choose to enable styling of the credit card components here. If you've installed custom theme, please ask the creator of this theme, or your agency, to style Mollie components to your liking.
 
+### User ID for Mollie in Shopware
+Shopware logs status changes in the "status history" tab per order. When an order is paid via a Mollie payment method, a status change will be logged, for example when the order is automatically set from "open" to "paid". This status changes are always linked to a user. Since there is no active user in your Shopware installation for Mollie, by default the column "user" will show up empty when a status change is triggered by the Mollie plugin. To prevent this, you can fill in a suitable user name in the "User ID for Mollie in Shopware" field. Once you have done this, status changes will be linked to this user ID. 
