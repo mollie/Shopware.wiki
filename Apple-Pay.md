@@ -2,15 +2,29 @@ Apple Pay allows the customer to simply pay using his assigned credit card in th
 Thus a payment can be done easily using either password input, Touch ID or even Face ID.
 
 
+## Minimum Requirements for Apple Pay
+Please note, that there are some minimum requirements to be able to use Apple Pay in your shop.
+
+
+#### Browser Requirements
+There are some requirements for customers to use Apple Pay.
+
+They have to use a compatible browser (Safari) on a compatible MAC (or iOS device) that has a Apple Pay card available.
+
+You can test if Apple Pay is available by opening this page with your browser: https://applepaydemo.apple.com
+
+
+
 ## Configuration
 The Apple Pay payment method can be enabled in the Shopware payment methods.
 Just activate it and you're good to go. (you might need to clear your caches).
 
+> The Mollie plugin will make sure to automatically hide the payment method on the payment selection page, 
+if Apple Pay is not available for the customer.
+
+
 ## Usage
 If enabled and selected by the user, a redirect to the Mollie payment page will happen as soon as the order is being placed.
 The external payment page will then start verifying and executing the payment with Apple Pay.
-
-Please keep in mind, that this payment method cannot detect whether Apple Pay is possible or not for the customer.
-If it's not possible, an error will be displayed and the customer is being redirected back to the confirm page.
 
 > Attention - if you want to use Apple Pay as express checkout directly within your shop, please read [Apple Pay Direct](Apple-Pay-Direct).
