@@ -2,15 +2,15 @@ There are many things you can configure in this plugin.
 Here is a description about every single configuration option.
 
 
-1. [Authorization](#Authorization)
-2. [Orders Behaviour](#Orders-Behaviour)
-    2. [Payment Flow](#Payment-Flow)
-    2. [Order Identifiers](#Order-Identifiers)
-    2. [Shipping](#Shipping)
-3. [Mails](#Mails)
-4. [Payment Methods](#Payment-Methods)
-    4. [Credit Card](#Credit-Card)
-4. [Other](#Other)
+- [Authorization](#Authorization)
+- [Orders Behaviour](#Orders-Behaviour)
+    - [Payment Flow](#Payment-Flow)
+    - [Order Identifiers](#Order-Identifiers)
+    - [Shipping](#Shipping)
+- [Mails](#Mails)
+- [Payment Methods](#Payment-Methods)
+    - [Credit Card](#Credit-Card)
+- [Other](#Other)
 
 
 
