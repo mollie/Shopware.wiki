@@ -22,3 +22,4 @@ Mollie Plugin
 
 ## Help
 - [Troubleshooting](Troubleshooting)
+- [Known Issues](Known-Issues)

@@ -21,3 +21,4 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 
 ## Help
 - [Troubleshooting](Troubleshooting)
+- [Known Issues](Known-Issues)
