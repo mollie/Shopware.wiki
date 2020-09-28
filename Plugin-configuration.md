@@ -2,6 +2,18 @@ There are many things you can configure in this plugin.
 Here is a description about every single configuration option.
 
 
+1. [Authorization](#Authorization)
+2. [Orders Behaviour](#Orders-Behaviour)
+    2. [Payment Flow](#Payment-Flow)
+    2. [Order Identifiers](#Order-Identifiers)
+    2. [Shipping](#Shipping)
+3. [Mails](#Mails)
+4. [Payment Methods](#Payment-Methods)
+    4. [Credit Card](#Credit-Card)
+4. [Other](#Other)
+
+
+
 ### Authorization
 Please configure these settings to make sure the
 communication from and to Mollie works correctly. 
