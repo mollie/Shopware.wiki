@@ -4,11 +4,10 @@ Klarna Pay Later allows your customers to order in your shop, and pay the amount
 - [Configuration](#Configuration)
 - [Workflow](#Workflow)
 - [Shipping an order](#Shipping-an-order)
-    - [1. Manual Shipping](#1.-Manual-Shipping)
-    - [2. Order Status Transition (Single Order)](#2.-Order-Status-Transition-(Single-Order))
-    - [3. Order Status Transition (Batch Processing)](#3.-Order-Status-Transition-(Batch-Processing))
-    - [4. CLI Command](#4.-CLI-Command)
-
+    - [1. Manual Shipping](#1-Manual-Shipping)
+    - [2. Order Status Transition (Single Order)](#2-Order-Status-Transition-Single-Order)
+    - [3. Order Status Transition (Batch Processing)](#3-Order-Status-Transition-Batch-Processing)
+    - [4. CLI Command](#4-cli-command)
 
 
 ## Configuration
@@ -56,7 +55,7 @@ As soon as this is executed, your order will transition to "paid" within your Mo
 If you want to automatically mark orders as shipped when you change the "order status", you first
 have to configure what status the Mollie plugin needs to listen to.
 
-Please set the "Status on which order is marked as sent" in the [Plugin Configuration](#Plugin-Configuration).
+Please set the "Status on which order is marked as sent" in the [Plugin Configuration](Plugin-Configuration).
 ...also clear your caches...
 
 If you now open the order in the Shopware backend, and set the status of the order to the one from your configuration,
