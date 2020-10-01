@@ -2,7 +2,7 @@ This is a list of all available CLI commands that are available.
 
 To start a command please execute it like with the following line (sample command)
 
-> php bin/console mollie:ship:klarna
+<code>php bin/console mollie:ship:klarna</code>
 
 
 | Command |Description |
