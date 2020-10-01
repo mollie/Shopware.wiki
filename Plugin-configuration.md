@@ -49,6 +49,7 @@ your payment flow and how you want to treat orders.
 | Configuration | Default |Description |
 | --- | --- | --- |
 | "Order Status" for shipped orders | - |When an order is paid with Klarna Pay Later, the order has to be marked as shipped at Mollie. When the order is shipped, Klarna will ask the customer to pay for their received goods. You can here choose which status the order in Shopware gets after being shipped. Don't use this setting if another plugin (for instance Pickware) handles your shipments. |
+| Status on which order is marked as "sent" | - | If you select a status here, the order payments (e.g. with Klarna) will automatically be shipped as soon as a transition to this status happens. |
 
 
 ### Mails
