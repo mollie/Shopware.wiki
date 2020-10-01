@@ -16,6 +16,7 @@ Mollie Plugin
 - [Apple Pay](Apple-Pay)
 - [Apple Pay Direct](Apple-Pay-Direct)
 - [Credit Card](Credit-Card)
+- [EPS](EPS)
 - [Klarna Pay Later](Klarna-Pay-Later)
 
 ## Others
