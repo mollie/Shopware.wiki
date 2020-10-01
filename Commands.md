@@ -1,4 +1,4 @@
-This is a list of all available CLI commands that are available.
+This is a list of all available CLI commands.
 
 To start a command please execute it like with the following line (sample command)
 
