@@ -53,15 +53,33 @@ As soon as this is executed, your order will transition to "paid" within your Mo
 
 
 ### 2. Order Status Transition (Single Order)
+If you want to automatically mark orders as shipped when you change the "order status", you first
+have to configure what status the Mollie plugin needs to listen to.
 
-- we're sorry, this documentation will follow
+Please set the "Status on which order is marked as sent" in the [Plugin Configuration](#Plugin-Configuration).
+...also clear your caches...
+
+If you now open the order in the Shopware backend, and set the status of the order to the one from your configuration,
+the Mollie plugin will automatically mark the order as "shipped" in your Mollie dashboard.
+
 
 ### 3. Order Status Transition (Batch Processing)
+It's also possible to update multiple orders with the Shopware "batch processing" in the backend to
+mark orders as shipped.
 
-- we're sorry, this documentation will follow
+Please adjust your plugin configuration as described above. 
+If you now start a batch update of orders, the same thing will happen as with the single order transition.
+
 
 ### 4. CLI Command
+Merchants who want to automate their workflows, can also use our provided CLI command to
+mark orders as shipped.
 
-- we're sorry, this documentation will follow
+> php bin/console mollie:ship:klarna
 
+This command will look for all Klarna payments.
 
+If they match your configured order status as described above, and their payment status 
+is not OPEN and not CANCELLED, the command will start with the shipping.
+
+Please note, this is only done, if its not already marked as "shipped".
