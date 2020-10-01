@@ -6,6 +6,9 @@ If your shop theme is not too customized, the Apple Pay button should be display
 Customers can immediately proceed with the checkout, while Shopware creates a simple guest account for them.
 
 
+[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/applepay_direct/preview.png">]()
+
+
 
 ## Minimum Requirements for Apple Pay
 Please note, that there are some minimum requirements to be able to use Apple Pay in your shop.
