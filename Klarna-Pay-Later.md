@@ -75,7 +75,7 @@ If you now start a batch update of orders, the same thing will happen as with th
 Merchants who want to automate their workflows, can also use our provided CLI command to
 mark orders as shipped.
 
-> php bin/console mollie:ship:klarna
+<code>php bin/console mollie:ship:klarna</code>
 
 This command will look for all Klarna payments.
 
