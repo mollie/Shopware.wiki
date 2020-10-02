@@ -91,21 +91,7 @@ Besides this, here are a few things that can go wrong.
 
 * Do you have a custom theme for your shop? Maybe the blocks are overwritten or removed, so that the buttons are not added correctly?
 
-  
-
-#### Multiple Domains
-If you have multiple domains, please keep in mind that Mollie stores all your domains for the 
-verification requests to Apple. 
-This could lead to the problem that you e.g have a domain for staging and a domain for production. Both are known by Mollie in your profile.
-If you then remove the staging shop (and thus the domain verification file is not available anymore), then payments
-on the production server might not work anymore, because that other domain is missing.
-
-> Please note that this is not intended and will be fixed by Mollie.
-
-In the meantime, either make sure both domains are available, or contact the Mollie support to
-remove the deprecated domain.
-
-
+ 
 
 
 #### Payment not working
