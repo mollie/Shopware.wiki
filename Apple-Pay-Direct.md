@@ -5,6 +5,9 @@ You can activate this payment by simply activating the payment method "Apple Pay
 If your shop theme is not too customized, the Apple Pay button should be displayed immediately in compatible browsers after clearing your caches.
 Customers can immediately proceed with the checkout, while Shopware creates a simple guest account for them.
 
+If you have customized your shop, the Mollie Plugin will try to find a quantity dropdown on the PDP. 
+If it's not found, the quantity 1 will be used to keep Apple Pay Direct working for you.
+
 
 [<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/applepay_direct/preview.png">]()
 
