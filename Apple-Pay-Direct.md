@@ -1,5 +1,19 @@
 (Plugin 1.6.0 and above)
 
+- [Overview](#overview)
+- [Minimum Requirements for Apple Pay](#minimum-requirements-for-apple-pay)
+    - [Shop Requirements](#shop-requirements)
+    - [Browser Requirements](#browser-requirements)
+- [Configuration](#configuration)
+    - [Shipping Method](#shipping-method)
+    - [Currencies](#currencies)
+- [Testing Apple Pay](#testing-apple-pay)
+- [Logs and Monitoring](#logs-and-monitoring)
+- [Troubleshooting](#troubleshooting)
+
+
+## Overview
+
 Apple Pay Direct allows your customers to do a quick checkout on product detail pages or within their carts.
 You can activate this payment by simply activating the payment method "Apple Pay Direct" in your Shopware backend.
 If your shop theme is not too customized, the Apple Pay button should be displayed immediately in compatible browsers after clearing your caches.
