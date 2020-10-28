@@ -8,7 +8,7 @@ Klarna Pay Later allows your customers to order in your shop, and pay the amount
     - [2. Order Status Transition (Single Order)](#2-Order-Status-Transition-Single-Order)
     - [3. Order Status Transition (Batch Processing)](#3-Order-Status-Transition-Batch-Processing)
     - [4. CLI Command](#4-cli-command)
-    - [5. Status Transitions](#5-status-transitions-csv-plugins-)
+    - [5. Status Transitions (CSV, Plugins, ...)](#5-status-transitions-csv-plugins-)
 
 
 ## Configuration
