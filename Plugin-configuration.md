@@ -10,6 +10,7 @@ Here is a description about every single configuration option.
 - [Mails](#Mails)
 - [Payment Methods](#Payment-Methods)
     - [Credit Card](#Credit-Card)
+    - [Apple Pay Direct](#Apple-Pay-Direct)
 - [Other](#Other)
 
 
@@ -67,6 +68,12 @@ your payment flow and how you want to treat orders.
 | --- | --- | --- |
 | Credit Card Components | - | Here you can enable Mollie's credit card components, which enables a form in the checkout where a customer can fill out it's credit card details right in the checkout process. Read more about the credit card components here: https://docs.mollie.com/guides/mollie-components/overview |
 | Credit Card Components Styling | - | When using the default theme of Shopware, you can choose to enable styling of the credit card components here. If you've installed custom theme, please ask the creator of this theme, or your agency, to style Mollie components to your liking.|
+
+#### Apple Pay Direct
+
+| Configuration | Default |Description |
+| --- | --- | --- |
+| Apple Pay Direct Restrictions | - | Avoid the Apple Pay button from being displayed on specific pages in your shop without the need to code anything. Add a new restricted slot from the list and it will not be displayed anymore. |
 
 
 ### Other
