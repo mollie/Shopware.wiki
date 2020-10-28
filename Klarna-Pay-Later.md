@@ -8,6 +8,7 @@ Klarna Pay Later allows your customers to order in your shop, and pay the amount
     - [2. Order Status Transition (Single Order)](#2-Order-Status-Transition-Single-Order)
     - [3. Order Status Transition (Batch Processing)](#3-Order-Status-Transition-Batch-Processing)
     - [4. CLI Command](#4-cli-command)
+    - [5. Status Transitions](#5-status-transitions)
 
 
 ## Configuration
@@ -82,3 +83,19 @@ If they match your configured order status as described above, and their payment
 is not OPEN and not CANCELLED, the command will start with the shipping.
 
 Please note, this is only done, if its not already marked as "shipped".
+
+We've also added an "auto-repair" mechanism.
+This means, if you have marked your orders as "shipped" in Mollie, the CLI command will recognize it and skip that order.
+
+Also, "final" states like "cancelled" or "expired" will be skipped too.
+
+
+### 5. Status Transitions (CSV, Plugins, ...)
+The Mollie plugin will automatically listen for any status transitions of your order.
+This can either be, when a CSV import is executed, or when a 3rd party plugin updates your order.
+
+The integration is done using Doctrine Entity "postUpdate" events.
+
+This means, as soon as you or your plugin uses the preffered way of updating an order by using the Entity Manager, 
+the Klarna shipping detection will be triggered.
+Depending on your plugin configuration, orders are then automatically marked as "shipped" when conditions are met.
