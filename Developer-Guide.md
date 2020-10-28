@@ -4,6 +4,9 @@ We know that it can be a hassle and thus we're trying to also make the plugin a 
 
 Here is a list of developer features we provide.
 
+- [Webhooks locally](#webhooks-locally)
+- [Apple Pay Direct locally](#apple-pay-direct-locally)
+
 
 ## Webhooks locally
 It's possible to receive real webhooks from Mollie, even if you develop locally.
@@ -71,7 +74,7 @@ Instead we have to move our complete shop domain to the public domain from NGROK
 Thus, please start NGROK without any header rewrites:
 
 ```ruby 
-ngrok http 443
+./ngrok http 443
 ```
 
 
