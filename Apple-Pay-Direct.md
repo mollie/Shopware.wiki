@@ -7,6 +7,7 @@
 - [Configuration](#configuration)
     - [Shipping Method](#shipping-method)
     - [Currencies](#currencies)
+    - [Display Restrictions](#display-restrictions)
 - [Testing Apple Pay](#testing-apple-pay)
 - [Logs and Monitoring](#logs-and-monitoring)
 - [Troubleshooting](#troubleshooting)
@@ -70,6 +71,19 @@ show a dropdown selection and provide the user the option to select his preferre
 #### Currencies
 The Apple Pay sheet will automatically show the currency of your current shop.
 It's an ease to have international shops and different currencies running with Apple Pay.
+
+
+#### Display Restrictions
+The Apple Pay button is automatically added in different places in your Shopware shop.
+It's of course possible to use the default Smarty behaviour as a developer to adjust or even remove the buttons.
+But what if you are not a developer?
+
+The plugin configuration allows you to restrict Apple Pay from being displayed in any of the integrated places.
+
+Just add a new restriction, save and clear your caches.
+The Apple Pay button is now removed from the places you have selected.
+
+[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/applepay_direct/display-restrictions.png">]()
 
 
 
