@@ -22,6 +22,7 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 - [Commands](Commands)
 - [Refunds](Refunds)
 - [Stock](Stock)
+- [Developer Guide](Developer-Guide)
 
 ## Help
 - [Troubleshooting](Troubleshooting)

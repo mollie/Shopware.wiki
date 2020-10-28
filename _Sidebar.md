@@ -23,6 +23,7 @@ Mollie Plugin
 - [Commands](Commands)
 - [Refunds](Refunds)
 - [Stock](Stock)
+- [Developer Guide](Developer-Guide)
 
 ## Help
 - [Troubleshooting](Troubleshooting)
