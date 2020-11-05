@@ -10,6 +10,25 @@ German customers should use: [meinsupport@mollie.com](mailto:meinsupport@mollie.
 International customers are requested to use: [info@mollie.com](mailto:info@mollie.com)
 
 
+<hr />
+
+#### How to help us?
+
+##### Logs
+We may ask you to provide us some Mollie logs of your Shopware system.
+You can find these in the Shopware Backend as visible on the screenshot.
+
+The Mollie logs are mixed with other logs of other plugins.
+Please select a file: "plugin_..." see the logs.
+There are different files, depending on the environment (production, ...) as well as a single file
+for a specific date.
+
+> Please keep in mind, that only logs of usually the last 5 days are kept by Shopware.
+
+[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/support/logs.png">]()
+
+
+<hr />
 
 ### How was our support?
 Please let us know how we did!
