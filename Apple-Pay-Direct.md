@@ -10,6 +10,9 @@
     - [Display Restrictions](#display-restrictions)
 - [Testing Apple Pay](#testing-apple-pay)
 - [Logs and Monitoring](#logs-and-monitoring)
+- [Customization](#customization)
+    - [Blocks](#blocks)
+    - [Styles](#styles)
 - [Troubleshooting](#troubleshooting)
 
 
@@ -106,6 +109,34 @@ is done using your TEST key.
 Everything that can go wrong is added as a new log entry in the Shopware Backend Logs.
 Most of the time, the responses from the Mollie servers already tell you what the problem is.
 
+
+## Customization
+You can customize the Apple Pay buttons with the Shopware/Smarty default behaviour by modifying the blocks or the stylesheets.
+So this can be done like with every other component in Shopware.
+
+### Blocks
+Every Apple Pay button has its own block that can be modified.
+
+```ruby 
+{block name="frontend_checkout_ajax_cart_apple_pay_direct"}
+    ...
+{/block}
+```
+
+You can simply append or prepend your own layout, or even override or remove such a block completely in your theme.
+
+
+### Styles
+Every Apple Pay button has an individual "div" container like 
+
+```ruby 
+<div class="apple-pay--container apple-pay--container--ajax-cart">
+    ...
+</div>
+```
+
+So you can add a style for all Apple Pay containers, or for a specific one.
+With that approach it's possible to adjust margins, spacings and other things.
 
 
 
