@@ -2,9 +2,6 @@ Here you can find a list of different problems along with possible solutions.
 Let us know, if anything is missing!
 
 
-
-## Installation
-
 ## Payment Methods
 
 ### Payment method not existing in Shopware
