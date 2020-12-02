@@ -24,3 +24,10 @@ There should be no need to mark this order as "shipped".
 
 If you want to use this feature for all payments and not only for Klarna, you might want to enable creating orders for ALL payment methods besides Klarna in the [Plugin Configuration](Plugin-Configuration).
 
+
+### Order is refunded but stays "paid"
+
+With one of the recent changes in Mollie, the process of a refund takes a bit.
+So if you start a refund, it's not automatically refunded and thus appears as "paid" in Shopware.
+Once the refund is complete, it will be automatically updated in Shopware using webhook notifications.
+You can open the transaction in the Mollie dashboard to see if a refund is in process.
