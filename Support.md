@@ -29,7 +29,7 @@ Please consider this will use more disk space.
 
 > Please keep in mind, that only logs of usually the last 14 days are kept by Shopware.
 
-[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/support/logs.png">]()
+[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/support/mollie_logs.png">]()
 
 
 <hr />
