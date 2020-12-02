@@ -70,7 +70,7 @@ your payment flow and how you want to treat orders.
 | --- | --- | --- |
 | Display Restrictions | - | Avoid the Apple Pay button from being displayed on specific pages in your shop without the need to code anything. Add a new restricted slot from the list and it will not be displayed anymore. |
 
-### Bank Transfer
+#### Bank Transfer
 | Configuration | Default |Description |
 | --- | --- | --- |
 | Payment term (days) | - | Set your custom payment term in days. Please note that this is only the time your customer has to be. Mollie will also add 2 additional days for the transfer to happen, and also consider weekends and holidays. |
