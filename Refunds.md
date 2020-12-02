@@ -29,3 +29,12 @@ This enables merchants to refund single items, in addition to refunding an amoun
 * _In the column 'refunded items' you can see how many items are refunded in total_
 * _Once all items on a order line are refunded, the icon won't be available anymore_
 * _This functionality is only available for orders that are created after updating your plugin to 1.5.18 (or higher)_
+
+
+## Troubleshooting
+
+With one of the recent changes in Mollie, the process of a refund takes a bit.
+So if you start a refund, it's not automatically refunded and thus appears as "paid" in Shopware.
+Once the refund is complete, it will be automatically updated in Shopware using webhook notifications.
+You can open the transaction in the Mollie dashboard to see if a refund is in process.
+
