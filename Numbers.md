@@ -1,6 +1,6 @@
 ## Mollie Transaction Details
 
-Did you ever ask yourself why your Mollie transaction details show different text and numbers?
+Did you ever ask yourself why your Mollie transaction details show different texts and numbers?
 
 This is due to different plugin configurations and different use cases.
 
