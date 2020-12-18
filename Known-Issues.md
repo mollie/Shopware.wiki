@@ -23,4 +23,4 @@ Do you know what happens? Did you experience it and did you find a solution?!
 Help us and receive cool Mollie merchandise as bug bounty for this issue.
 
 Just create a Pull Request at https://github.com/mollie/Shopware and show the issue and the solution.
-We will then check it and make sure you'll get that awesome merchandise if you have successfully found it.
+We will then check it and make sure you'll get that awesome merchandise if you are the first one who has successfully found it.
