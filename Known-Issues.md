@@ -3,4 +3,24 @@ Here you can find a list of known issues that we are aware of.
 
 ## General
 
-There are no known issues with the latest version 1.6.7
+
+### Missing Orders [BUG BOUNTY]
+We are aware of a very rare case for some merchants where orders might be missing with a special plugin configuration.
+
+If you let the plugin create Shopware orders AFTER the payment when the user comes back from the Mollie page,
+it can happen that somehow no order is created in Shopware - without any direct related error.
+This only happens sometimes.
+
+We are investigating this issue and doing our best, unfortunately its very hard to find it at the moment.
+
+#### Solution
+What solves it, is to configure the plugin to create the order BEFORE the payment (if possible for the merchant).
+Then the order is always existing (no matter what), but might consume more order numbers in case of payment failures.
+
+#### Bug Bounty
+Do you know what happens? Did you experience it and did you find a solution?!
+
+Help us and receive cool Mollie merchandise as bug bounty for this issue.
+
+Just create a Pull Request at https://github.com/mollie/Shopware and show the issue and the solution.
+We will then check it and make sure you'll get that awesome merchandise if you have successfully found it.
