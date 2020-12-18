@@ -1,3 +1,7 @@
+
+- [Mollie Transaction Details](#mollie-transaction-details)
+
+
 ## Mollie Transaction Details
 
 Did you ever ask yourself why your Mollie transaction details show different texts and numbers?
