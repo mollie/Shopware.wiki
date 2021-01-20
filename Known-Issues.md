@@ -12,6 +12,8 @@ it can happen that somehow no order is created in Shopware - without any direct 
 This only happens sometimes.
 
 We are investigating this issue and doing our best, unfortunately its very hard to find it at the moment.
+With Version 1.7.0 we've improved the whole payment flow including logs, so it might be easier to find the origin cause of this error.
+
 
 #### Solution
 What solves it, is to configure the plugin to create the order BEFORE the payment (if possible for the merchant).
