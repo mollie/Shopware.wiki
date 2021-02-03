@@ -12,45 +12,44 @@ There are 2 ways to install this plugin.
 Either use the official Shopware Plugin store, or download a release, version or pre-release on GitHub and install it manually.
 
 
-
-
 #### Shopware Store
-
 1.  Download our plugin in the Shopware store or in the Plugin Manager in your Shopware Backend
 2.  Install and Activate the plugin
 
 
-
-#### Manual Installation
-You can also download the ZIP file from GitHub.
-
-For **stable releases**, you might want to download your preferred version from the [GitHub Releases](https://github.com/mollie/Shopware/releases) page.
-
-Do not use the automatically created source_code.zip files. These won't work in Shopware.
-Instead, please use the manually attached ZIP file (e.g. MollieShopware-vX.Y.Z.zip, ...).
-
+#### Github Installation
+You download a version from GitHub.
+Please use the attached ZIP files (Mollieshopware-vX.Y.Z.zip) from the list of available releases: [GitHub Releases](https://github.com/mollie/Shopware/releases).
 
 You can also grab any commit or branch you want to try - in this case you need to create your own ZIP file to upload
 it in the Shopware Backend, or just replace the existing files within the plugin directory.
 
-
-
 > Please note, that only stable and official releases are tested on our side.
-There's no guarantee or warranty for pre-releases or self made versions from commits.
+There's no guarantee or warranty for pre-releases or selfmade versions from commits.
 
-
-
-Don't forget, if it's your first time with the Mollie plugin, you also need to install and activate the plugin.
-
+If you have your version, please install and activate the plugin.
 
 
 
 ### 3. Finalizing steps
 It's time to configure your plugin to make it work in your shop.
 
-To let the plugin create payment methods, enter either a LIVE or TEST API Key and make sure the TestMode matches your entered key. When clicking on save, your payment methods are being installed.
+The plugin will create Shopware payment methods that can be used like any other payment methods.
 
-If, for any case, the payment methods are not installed, try reinstalling the plugin while still having your API key configured.
+To add these methods, either set a LIVE or TEST API Key and make sure the Test Mode matches your entered key. 
+Save your plugin settings and then click on the "Update Payment Methods" button in the plugin configuration to import all payment methods that
+are unlocked for your account.
 
-Please see our section on [plugin configuration](Plugin-Configuration.md) for more.
+> If this somehow shows an error, double check your API keys, Test Mode and maybe try to clear your caches. Then it should definitely work.
+
+
+### 4. Done
+That's it.
+If you now enable the new payment methods, it should already work.
+
+Please see our section on [plugin configuration](Plugin-Configuration.md) to get more out of the plugin
+and adjust it to fit your business.
+
+
+Thank you for being a part of Mollie!
 
