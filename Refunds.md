@@ -80,4 +80,5 @@ The amount to be refunded does also somehow depend on what you, as a merchant, p
 So let's imagine "buy 3 same t-shirts and get 1 FREE". The customer then returns 1 item - what would you refund - 1 full price, 1/3rd price or NOTHING?
 
 The only solution is to do a refund with a custom amount that you as a merchant approves.
+
 At the moment this can only be done with a CLI command or directly in the Mollie Dashboard.
