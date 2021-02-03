@@ -13,6 +13,8 @@ This only happens in this case:
 The orders are generated when the user is redirected back from Mollie to Shopware.
 Somehow this happens multiple times for a handful of customers, for whatever reason.
 
+> Unfortunately this does not happen in SANDBOX mode!
+
 The latest version 1.7.1 fixes this problem by skipping the order creation process and continuing with
 the defined workflow.
 
