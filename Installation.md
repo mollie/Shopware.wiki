@@ -1,3 +1,10 @@
+
+- [Mollie Account](#Mollie-Account)
+- [Install Plugin](#Install Plugin)
+- [Finalizing Steps](#Finalizing-Steps)
+
+
+
 ### 1. Mollie Account
 
 First you need your own Mollie Account.
@@ -10,6 +17,8 @@ Go to [Mollie](https://www.mollie.com/signup/) to create your account.
 There are 2 ways to install this plugin.
 
 Either use the official Shopware Plugin store, or download a release, version or pre-release on GitHub and install it manually.
+
+
 
 
 #### Shopware Store
@@ -31,7 +40,7 @@ If you have your version, please install and activate the plugin.
 
 
 
-### 3. Finalizing steps
+### 3. Finalizing Steps
 It's time to configure your plugin to make it work in your shop.
 
 The plugin will create Shopware payment methods that can be used like any other payment methods.
@@ -44,7 +53,7 @@ are unlocked for your account.
 
 
 ### 4. Done
-That's it.
+Congratulations, that's it!
 If you now enable the new payment methods, it should already work.
 
 Please see our section on [plugin configuration](Plugin-Configuration.md) to get more out of the plugin
