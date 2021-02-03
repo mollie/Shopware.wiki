@@ -6,7 +6,8 @@ Let us know, if anything is missing!
 
 ### Payment method not existing in Shopware
 
-If one or all payment methods do not exist in Shopware, please verify the following:
+If one or all payment methods do not exist in Shopware, please use the "Update Payment Methods" button
+in the plugin configuration, OR verify the following:
 
 * Is your payment method unlocked and enabled in the Mollie Dashboard?
 * Try to set either the LIVE Api Key + Test Mode ON, or the TEST Api Key + Test Mode OFF in the plugin configuration and reinstall the plugin. This should automatically fetch available payment methods from your Mollie account and create them in Shopware.

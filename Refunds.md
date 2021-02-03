@@ -5,6 +5,7 @@
 - [CLI Command](#CLI-Command)
     - [Full Refunds](#Full-Refunds)
     - [Partial Refunds](#Partial-Refunds)
+- [Logs](#Logs)
 - [Troubleshooting](#Troubleshooting)
 
 
@@ -62,6 +63,13 @@ You should get immediate response if it worked, or what the problem was.
 > Please keep in mind, Mollie does not allow to do partial refunds with custom amounts on specific line item.
 > Thus, the Shopware plugin starts a refund of the underlying Mollie transaction, if paid and allowed to be refunded.
 > This means that your Mollie order might not show a refund, but the connected transaction shows everything.
+
+
+## Logs
+The Mollie Shopware pugin logs all actions on refunds.
+Whether if started from CLI or the Shopware Backend, everything is logged.
+
+So if you ever wonder why something got refunded, you can easily scan your logs and see how it got triggered.
 
 
 
