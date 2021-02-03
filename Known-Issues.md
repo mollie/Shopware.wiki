@@ -18,9 +18,9 @@ Somehow this happens multiple times for a handful of customers, for whatever rea
 The latest version 1.7.1 fixes this problem by skipping the order creation process and continuing with
 the defined workflow.
 
-It still turned out that Shopware might also send confirmation mails again, even though NO transition happens with the
-order state...so (open to open).
-This will be fixed soon!
+It still turned out that even though Shopware does now correctly handle that no duplicate orders with the
+same transactions IDs will be created, they still send duplicate order confirmation mails.
+We will fix this soon!
 
 
 
