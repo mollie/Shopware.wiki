@@ -1,6 +1,6 @@
 
 - [Mollie Account](#Mollie-Account)
-- [Install Plugin](#Install Plugin)
+- [Install Plugin](#Install-Plugin)
 - [Finalizing Steps](#Finalizing-Steps)
 
 
