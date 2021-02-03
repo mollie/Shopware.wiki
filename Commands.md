@@ -8,5 +8,6 @@ To start a command please execute it like with the following line (sample comman
 | Command |Description |
 | --- | --- |
 | <code>mollie:ship:klarna</code> | Marks all Klarna orders as "shipped" if the condition for this is met. Please see more here: [Klarna Pay Later](Klarna-Pay-Later) |
+| <code>mollie:orders:refund orderNumber [amount]</code> | Starts a refund for the provided order number. Optionally you can do a partial refund by providing a custom amount. Please see more here: [Refunds](Refunds) |
 
 
