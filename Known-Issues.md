@@ -3,26 +3,6 @@ Here you can find a list of known issues that we are aware of.
 
 ## General
 
-### Duplicate Orders and Confirmation Mails
-Since Release 1.7.0 it turned out that some merchants see duplicate orders for the same Mollie transaction in their Backend.
-This only happens in this case:
-
-* Orders will be created AFTER the payment
-* only in some edge cases
-
-The orders are generated when the user is redirected back from Mollie to Shopware.
-Somehow this happens multiple times for a handful of customers, for whatever reason.
-
-> Unfortunately this does not happen in SANDBOX mode!
-
-The latest version 1.7.1 fixes this problem by skipping the order creation process and continuing with
-the defined workflow.
-
-It turned out that even though Shopware does now correctly handle that no duplicate orders with the
-same transactions IDs will be created, they still send duplicate order confirmation mails.
-We will fix this soon!
-
-
 
 ### Missing Orders [BUG BOUNTY]
 We are aware of a very rare case for some merchants where orders might be missing with a special plugin configuration.
