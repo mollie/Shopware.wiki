@@ -2,7 +2,7 @@ Mollie creates Standard Shopware Payment Methods automatically when installing t
 or when you update them manually afterwards.
 
 The approach of creating simple standard payment methods in Shopware means you have the
-advantage to mix these with things like shipping costs, risk management - so everything that Shopware allows you 
+advantage to combine them with things like shipping costs, risk management and more - so everything that Shopware allows you 
 to do with payment methods.
 
 
