@@ -30,7 +30,6 @@ Mollie Plugin
 ## Developer Guide
 - [Webhooks locally](Dev-Webhooks)
 - [Apple Pay Development](Dev-Apple-Pay)
-- [Commands](Commands)
 - [Events](Dev-Events)
 
 
