@@ -20,13 +20,18 @@ Mollie Plugin
 - [EPS](EPS)
 - [Klarna Pay Later](Klarna-Pay-Later)
 
-## Others
-- [Commands](Commands)
+## Mixed
 - [Refunds](Refunds)
 - [Stock](Stock)
 - [Numbers](Numbers)
 - [Maintenance Mode](Maintenance)
-- [Developer Guide](Developer-Guide)
+
+## Developer Guide
+- [Webhooks locally](Dev-Webhooks)
+- [Apple Pay Development](Dev-Apple-Pay)
+- [Commands](Commands)
+- [Events](Dev-Events)
+
 
 ## Help
 - [Troubleshooting](Troubleshooting)
