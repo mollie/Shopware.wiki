@@ -20,6 +20,7 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 - [Klarna Pay Later](Klarna-Pay-Later)
 
 ## Mixed
+- [Commands](Commands)
 - [Refunds](Refunds)
 - [Stock](Stock)
 - [Numbers](Numbers)
@@ -33,7 +34,6 @@ Here is a list of developer features we provide.
 
 - [Webhooks locally](Dev-Webhooks)
 - [Apple Pay Development](Dev-Apple-Pay)
-- [Commands](Commands)
 - [Events](Dev-Events)
 
 ## Help

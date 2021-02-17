@@ -21,6 +21,7 @@ Mollie Plugin
 - [Klarna Pay Later](Klarna-Pay-Later)
 
 ## Mixed
+- [Commands](Commands)
 - [Refunds](Refunds)
 - [Stock](Stock)
 - [Numbers](Numbers)
