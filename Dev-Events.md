@@ -89,7 +89,7 @@ You the custom event to modify the list of shippings that the user will see.
     public static function getSubscribedEvents()
     {
         return [
-            'Mollie_ApplePayDirect_getShippings_FilterResult => 'onMollieApplePayDirectShippings',
+            'Mollie_ApplePayDirect_getShippings_FilterResult' => 'onMollieApplePayDirectShippings',
         ];
     }
 
