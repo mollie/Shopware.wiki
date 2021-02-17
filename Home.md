@@ -9,6 +9,7 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 
 ## Configuration
 - [Plugin Configuration](Plugin-Configuration)
+- [Payment Methods](Payment-Methods)
 - [Webhooks](Webhooks)
 
 ## Payment Methods
