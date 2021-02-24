@@ -112,7 +112,7 @@ You the custom event to modify the list of shippings that the user will see.
 ```
 
 ## Apple Pay Direct Update Shipping 
-If you want to control what shipping method is allowed for Apple Pay Direct,
+If you want to overwrite the used shipping method of the Apple Pay Direct customer, 
 you can easily listen to that event too.
 It will give you access to modify the shipping identifier which is the shipping ID of Shopware.
 
