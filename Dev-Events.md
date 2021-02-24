@@ -5,6 +5,7 @@ specific parts in the payment flow on your own.
 - [Payment Status Update](#Payment-Status-Update)
 - [Order Status Update](#Order-Status-Update)
 - [Apple Pay Direct Shippings](#Apple-Pay-Direct-Shippings)
+- [Apple Pay Direct Update Shipping](#Apple-Pay-Direct-Update-Shipping)
 
 
 > Please note, all customizations in this area lead to a matching LOG entry if something has been
@@ -26,11 +27,11 @@ somehow need to use a different status.
     public static function getSubscribedEvents()
     {
         return [
-            Events::UPDATE_ORDER_PAYMENT_STATUS => 'onMollieUpdateOrderPaymentStatus',
+            Events::UPDATE_ORDER_PAYMENT_STATUS => 'onUpdateOrderPaymentStatus',
         ];
     }
 
-    public function onMollieUpdateOrderPaymentStatus(\Enlight_Event_EventArgs $args)
+    public function onUpdateOrderPaymentStatus(\Enlight_Event_EventArgs $args)
     {
         /** @var string $molliePaymentStatus */
         $molliePaymentStatus = $args->get('molliePaymentStatus');
@@ -60,11 +61,11 @@ somehow need to use a different status.
     public static function getSubscribedEvents()
     {
         return [
-            Events::UPDATE_ORDER_STATUS => 'onMollieUpdateOrderStatus',
+            Events::UPDATE_ORDER_STATUS => 'onUpdateOrderStatus',
         ];
     }
 
-    public function onMollieUpdateOrderStatus(\Enlight_Event_EventArgs $args)
+    public function onUpdateOrderStatus(\Enlight_Event_EventArgs $args)
     {
         /** @var string $mollieOrderStatus */
         $mollieOrderStatus = $args->get('mollieOrderStatus');
@@ -89,11 +90,11 @@ You the custom event to modify the list of shippings that the user will see.
     public static function getSubscribedEvents()
     {
         return [
-            'Mollie_ApplePayDirect_getShippings_FilterResult' => 'onMollieApplePayDirectShippings',
+            Events::APPLEPAY_DIRECT_GET_SHIPPINGS => 'onApplePayDirectGetShippings',
         ];
     }
 
-    public function onMollieApplePayDirectShippings(\Enlight_Event_EventArgs $args)
+    public function onApplePayDirectGetShippings(\Enlight_Event_EventArgs $args)
     {
         /** @var string $userCountryIso2 */
         $userCountryIso2 = $args->get('country');
@@ -110,3 +111,28 @@ You the custom event to modify the list of shippings that the user will see.
     }
 ```
 
+## Apple Pay Direct Update Shipping 
+If you want to control what shipping method is allowed for Apple Pay Direct,
+you can easily listen to that event too.
+It will give you access to modify the shipping identifier which is the shipping ID of Shopware.
+
+```php 
+    public static function getSubscribedEvents()
+    {
+        return [
+            Events::APPLEPAY_DIRECT_SET_SHIPPING => 'onApplePayDirectUpdateShipping',
+        ];
+    }
+
+    public function onApplePayDirectUpdateShipping(\Enlight_Event_EventArgs $args)
+    {
+        /** @var string $shippingIdentifier */
+        $shippingIdentifier = $args->getReturn();
+
+        # search for the appropriate identifier (id)
+        $shippingIdentifier = "12";
+
+        # set the new shipping method
+        $args->setReturn($shippingIdentifier);
+    }
+```
