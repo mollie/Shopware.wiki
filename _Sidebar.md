@@ -25,6 +25,7 @@ Mollie Plugin
 - [Refunds](Refunds)
 - [Stock](Stock)
 - [Numbers](Numbers)
+- [Status Transitions](Status-Transitions)
 - [Maintenance Mode](Maintenance)
 
 ## Developer Guide

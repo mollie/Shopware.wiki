@@ -24,6 +24,7 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 - [Refunds](Refunds)
 - [Stock](Stock)
 - [Numbers](Numbers)
+- [Status Transitions](Status-Transitions)
 - [Maintenance Mode](Maintenance)
 
 ## Developer Guide
