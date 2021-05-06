@@ -27,6 +27,6 @@ For now, a solution would be to set "Create Transactions only" in the plugin con
 That option would remove the hard validation checks of Mollie.
 
 > Please note, if activated, you will only get transactions and no orders in Mollie.
-> Verifiy your business needs first.
+> Verify your business needs first.
 > Also, this is not possible for any Klarna payments.
 > 
