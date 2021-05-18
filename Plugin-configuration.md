@@ -44,7 +44,6 @@ your payment flow and how you want to treat orders.
 | Configuration | Default |Description |
 | --- | --- | --- |
 | Send payment status mail | - | Shopware can send send status e-mails for every change in payments. You can turn these e-mails on or off here. |
-| Send refund status mail | - | Shopware can send an e-mail when the payment is refunded. You can turn this on or off here. |
 
 
 
