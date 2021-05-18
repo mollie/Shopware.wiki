@@ -1,4 +1,9 @@
+<p align="center">
+  <img src="https://www.mollie.com/external/icons/payment-methods/klarnapaylater.png"/>
+</p>
+
 Klarna Pay Later allows your customers to order in your shop, and pay the amount later.
+
 
 
 - [Configuration](#Configuration)

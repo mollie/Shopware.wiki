@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://www.mollie.com/external/icons/payment-methods/applepay.png"/>
+</p>
+
+
 (Plugin 1.6.0 and above)
 
 - [Overview](#overview)

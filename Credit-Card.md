@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://www.mollie.com/external/icons/payment-methods/creditcard.png"/>
+</p>
+
 
 - [Simple Credit Card](#simple-credit-card)
 - [Credit Card Components](#credit-card-components)

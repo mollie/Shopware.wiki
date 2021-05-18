@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://www.mollie.com/external/icons/payment-methods/applepay.png"/>
+</p>
+
+
 Apple Pay allows the customer to simply pay using his assigned credit card in the Apple system.
 Thus a payment can be done easily using either password input, Touch ID or even Face ID.
 

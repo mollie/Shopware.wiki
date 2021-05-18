@@ -1,25 +1,37 @@
-Welcome to the Wiki page of the Shopware 5 plugin for Mollie. 
+Welcome to the Wiki page of the Shopware 5 plugin for Mollie.
 
 Here we will guide you through the need to knows about the plugin for Shopware 5.
 
-
-
 ## Installation
+
 - [Installation](Installation)
 
 ## Configuration
+
 - [Plugin Configuration](Plugin-Configuration)
 - [Payment Methods](Payment-Methods)
 - [Webhooks](Webhooks)
 
 ## Payment Methods
+
 - [Apple Pay](Apple-Pay)
 - [Apple Pay Direct](Apple-Pay-Direct)
+- [Bancontact](Bancontact)
+- [Belfius](Belfius)
 - [Credit Card](Credit-Card)
 - [EPS](EPS)
+- [iDEAL](iDEAL)
+- [KBC / CBC](KBC-CBC)
 - [Klarna Pay Later](Klarna-Pay-Later)
+- [Klarna Slice It](Klarna-Slice-It)
+- [PayPal](PayPal)
+- [Przelewy24](Przelewy24)
+- [SEPA Bank Transfer](SEPA-Bank-Transfer)
+- [SEPA Direct Debit](SEPA-Direct-Debit)
+- [SOFORT](SOFORT)
 
 ## Mixed
+
 - [Commands](Commands)
 - [Refunds](Refunds)
 - [Stock](Stock)
@@ -28,16 +40,17 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 - [Maintenance Mode](Maintenance)
 
 ## Developer Guide
+
 Using payment plugins when developing your shop is not always the easiest part.
 
-We know that it can be a hassle and thus we're trying to also make the plugin a good companion for all shop developers out there.
-Here is a list of developer features we provide.
+We know that it can be a hassle and thus we're trying to also make the plugin a good companion for all shop developers out there. Here is a list of developer features we provide.
 
 - [Webhooks locally](Dev-Webhooks)
 - [Apple Pay Development](Dev-Apple-Pay)
 - [Events](Dev-Events)
 
 ## Help
+
 - [Troubleshooting](Troubleshooting)
 - [Support](Support)
 - [Known Issues](Known-Issues)
