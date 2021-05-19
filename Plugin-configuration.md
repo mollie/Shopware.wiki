@@ -38,7 +38,7 @@ your payment flow and how you want to treat orders.
 | Take over order statuses from Mollie | - | You can choose here whether to take over the status of orders in the Mollie dashboard in Shopware. This is for very specific setups only, most merchants choose No here.
 | Cancel failed orders | - | This setting is related to creating an order before finishing the payment (see below). When creating the order before finishing the payment, the order exists whether the payment went through or not. In these cases, you might like the order to be canceled automatically if the payment fails. |
 | Cancellation of total amount and shipping | - | If enabled, the total amount and shipping data is also removed again after an order is cancelled. If you do not want sums of cancelled orders to appear in your lists, you might want to use this feature. |
-| Reset stock on failed payment | - | Don't use this setting in combination with another plugin that handles your stock (for example Pickware). This setting is meant for shops where Shopware itself, without any plugins, handles the inventory. When turned on and a payment fails, the capture on the stock is automatically reset.|
+| Reset stock on failed payment | - | This will reset the capture of the order positions and increase the Shopware stock again. Do not use it, if you have another system that does the same. If you have Pickware please read our guide about [Pickware](#Pickware). |
 
 ### Mails
 | Configuration | Default |Description |

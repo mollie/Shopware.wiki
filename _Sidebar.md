@@ -41,6 +41,7 @@ Mollie Plugin
 - [Numbers](Numbers)
 - [Status Transitions](Status-Transitions)
 - [Maintenance Mode](Maintenance)
+- [Pickware](Pickware)
 
 ## Developer Guide
 

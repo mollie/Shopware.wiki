@@ -38,6 +38,7 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 - [Numbers](Numbers)
 - [Status Transitions](Status-Transitions)
 - [Maintenance Mode](Maintenance)
+- [Pickware](Pickware)
 
 ## Developer Guide
 
