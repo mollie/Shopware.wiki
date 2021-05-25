@@ -39,12 +39,13 @@ That means your stock should always be correct for valid and invalid payments.
 ### Create Order Before Payment
 
 If you have orders being created before the payment, then the stock is already decreased for the order before the payment happens.
+This is not about Pickware, but about a basic flow and approach in Shopware.
 
 This means, that it needs to be increased again in case of unsuccessful payments. Unsuccessful payments are defined as payment status: "failed", "cancelled" or "expired".
 
 To have that stock automatically repaired in that case, please configure the setting `Reset stock on failed payment` to `YES`. 
 
-This will set all quantities of positions in orders to "0" if the payment fails. That action will automatically reset the overall product stock in Shopware.
+This will set all quantities of positions in orders to "0" if the payment fails. That action will automatically reset the overall product stock in Shopware (Shopware default behaviour).
 
 > Please keep in mind - if you have any other service that automatically adjusts the stock in such workflows
 > or even an interactive system, please do not use this feature. In this case your other system should
