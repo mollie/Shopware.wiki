@@ -9,6 +9,7 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 ## Configuration
 
 - [Plugin Configuration](Plugin-Configuration)
+- [Payment Configuration](Payment-Configuration)
 - [Payment Methods](Payment-Methods)
 - [Webhooks](Webhooks)
 
@@ -33,6 +34,7 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 ## Mixed
 
 - [Commands](Commands)
+- [Shipments](Shipments)
 - [Refunds](Refunds)
 - [Stock](Stock)
 - [Numbers](Numbers)

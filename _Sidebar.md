@@ -12,6 +12,7 @@ Mollie Plugin
 ## Configuration
 
 - [Plugin Configuration](Plugin-Configuration)
+- [Payment Configuration](Payment-Configuration)
 - [Payment Methods](Payment-Methods)
 - [Webhooks](Webhooks)
 
@@ -36,6 +37,7 @@ Mollie Plugin
 ## Mixed
 
 - [Commands](Commands)
+- [Shipments](Shipments)
 - [Refunds](Refunds)
 - [Stock](Stock)
 - [Numbers](Numbers)
