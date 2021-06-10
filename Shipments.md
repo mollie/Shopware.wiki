@@ -85,7 +85,7 @@ This can either be, when a CSV import is executed, or when a 3rd party plugin up
 The integration is done using Doctrine Entity "postUpdate" events.
 
 This means, as soon as you or your plugin uses the preferred way of updating an order by using the Entity Manager,
-the Klarna shipping detection will be triggered.
+the shipping detection will be triggered.
 Depending on your plugin configuration, orders are then automatically marked as "shipped" when conditions are met.
 
 
