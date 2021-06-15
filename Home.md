@@ -21,6 +21,7 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 - [Belfius](Belfius)
 - [Credit Card](Credit-Card)
 - [EPS](EPS)
+- [Giropay](Giropay)
 - [iDEAL](iDEAL)
 - [KBC / CBC](KBC-CBC)
 - [Klarna Pay Later](Klarna-Pay-Later)

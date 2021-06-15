@@ -24,6 +24,7 @@ Mollie Plugin
 - [Belfius](Belfius)
 - [Credit Card](Credit-Card)
 - [EPS](EPS)
+- [Giropay](Giropay)
 - [iDEAL](iDEAL)
 - [KBC / CBC](KBC-CBC)
 - [Klarna Pay Later](Klarna-Pay-Later)
