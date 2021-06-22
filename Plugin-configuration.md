@@ -37,8 +37,8 @@ your payment flow and how you want to treat orders.
 | Transaction number for orders | - | Mollie has transaction numbers like ord_12u4kwe1 or tr_n1ad124i. Some payment methods have their own transaction numbers, for instance Paypal. You can choose here which transaction number you'd like to store on and order in Shopware in these cases. |
 | Update Order Status automatically | - | You can choose here whether to take over the status of orders in the Mollie dashboard in Shopware. This is for very specific setups only, most merchants choose No here.
 | Cancel failed orders | - | This setting is related to creating an order before finishing the payment (see below). When creating the order before finishing the payment, the order exists whether the payment went through or not. In these cases, you might like the order to be canceled automatically if the payment fails. |
-| Cancellation of total amount and shipping | - | If enabled, the total amount and shipping data is also removed again after an order is cancelled. If you do not want sums of cancelled orders to appear in your lists, you might want to use this feature. |
-| Reset stock on failed payment | - | This will reset the capture of the order positions and increase the Shopware stock again. Do not use it, if you have another system that does the same. If you have Pickware please read our guide about [Pickware](Pickware). |
+| Cancellation of all amounts | - | If enabled, all amounts (total amount, shipping costs) are reset when an order is cancelled. If you do not want sums of cancelled orders to appear in your lists, you might want to use this feature. |
+| Reset stock on failed payment | - | This will reset the capture of the order positions and increase the Shopware stock again. Thus, it will also substract the item amount from the total amount of the order. Do not use it, if you have another system that does the same. If you have Pickware please read our guide about [Pickware](Pickware). |
 | Automatic shipping status | - | If you select a status here, the order payments will automatically be shipped as soon as a transition to this status happens. |
 
 ### Mails
