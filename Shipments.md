@@ -103,12 +103,20 @@ We start by updating our shipping costs in Shopware.
 Only the name of the entry and the tracking url are important for Mollie.
 
 The name of the shipping method will be used as the "carrier" name in Mollie.
+
 If you also want to provide tracking URLs then simply configure it with Shopware standard.
 
-Here is a quick snippet with a carrier URL along with the tracking code of the order
+Here are 2 templates with a carrier URL along with the tracking code of the order.
+The tracking code is filled with 1 of 2 possible variables that Shopware offers.
+All other variables lead to either an empty value in the place of the variable, or an empty URL that is not sent to Mollie.
+Thus, the worst case should be, that the URL is not sent, but a shipping should always work.
 
 ```ruby 
+# Option 1
 https://my-carrier.domain/xyz/?my-code-param={$sOrder.trackingcode}
+
+# Option 2
+https://my-carrier.domain/xyz/?my-code-param={$offerPosition.trackingcode}
 ```
 
 [<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/shipments/shipping-costs.png">]()
