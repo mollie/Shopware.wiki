@@ -5,7 +5,7 @@
 - [CLI Command](#CLI-Command)
     - [Full Refunds](#Full-Refunds)
     - [Partial Refunds](#Partial-Refunds)
-- [Shopware API](#Shopware API)
+- [Shopware API](#Shopware-API)
     - [Full Refunds](#Full-Refunds)
     - [Partial Refunds](#Partial-Refunds)
 - [Logs](#Logs)
