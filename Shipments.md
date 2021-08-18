@@ -92,6 +92,7 @@ Depending on your plugin configuration, orders are then automatically marked as 
 
 ### 6. Shopware API
 You can also trigger shipments by using the Shopware API.
+
 Please configure a user in the backend with API access, which will then be used to authenticate.
 
 Shipments can either be started as full shipment or partial shipment.
