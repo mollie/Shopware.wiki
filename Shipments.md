@@ -5,7 +5,8 @@
     - [2. Order Status Transition (Single Order)](#2-Order-Status-Transition-Single-Order)
     - [3. Order Status Transition (Batch Processing)](#3-Order-Status-Transition-Batch-Processing)
     - [4. CLI Command](#4-cli-command)
-    - [5. Status Transitions (CSV, Plugins, ...)](#5-status-transitions-csv-plugins-)
+    - [5. Status Transitions (CSV, Plugins, ...)](#5-status-transitions-csv-plugins)
+    - [6. Shopware API](#6-shopware-api)
 - [Tracking Information](#Tracking-Information)
 
 
@@ -88,6 +89,32 @@ This means, as soon as you or your plugin uses the preferred way of updating an 
 the shipping detection will be triggered.
 Depending on your plugin configuration, orders are then automatically marked as "shipped" when conditions are met.
 
+
+### 6. Shopware API
+You can also trigger shipments by using the Shopware API.
+Please configure a user in the backend with API access, which will then be used to authenticate.
+
+Shipments can either be started as full shipment or partial shipment.
+
+#### Full Shipment
+Use this URL and provide the Shopware order number to start a full shipment of all items in your order.
+
+```ruby 
+https://my-shop.domain/api/mollie/ship/order?number=(swOrderNumber)
+```
+
+#### Partial Shipment
+Use this URL and provide the Shopware order number as well as the article number that you would like to ship.
+If you add a quantity, only that quantity of the article will be shipped.
+If you skip the quantity the full position of that article is being shipped.
+
+```ruby 
+# Ship the full position of the article
+https://my-shop.domain/api/mollie/ship/item?order=(swOrderNumber)&article=(swArticleNumber)
+
+# Ship only 2 items of that article position
+https://my-shop.domain/api/mollie/ship/item?order=(swOrderNumber)&article=(swArticleNumber)&quantity=2
+```
 
 
 ## Tracking Information
