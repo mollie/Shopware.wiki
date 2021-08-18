@@ -3,6 +3,21 @@ These can be found in the details of a payment method.
 
 [<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/configuration/payment-config.png">]()
 
+
+## Shopware Settings
+
+### Name / Translation
+
+You can easily change the name and translation of your payment method using the Shopware features.
+Use the `description` field in the payment method settings and change it to any other value.
+
+If you want to translate the payment method for sub shops or other languages, please use the globe icon and the 
+Shopware translation window next to the description field.
+
+
+
+## Mollie Settings
+
 ### API Method
 This configuration allows you to individually define if this payment method creates only transactions or also an order in Mollie.
 The default value is to use the "global setting" from the plugin configuration.
