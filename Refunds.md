@@ -5,6 +5,9 @@
 - [CLI Command](#CLI-Command)
     - [Full Refunds](#Full-Refunds)
     - [Partial Refunds](#Partial-Refunds)
+- [Shopware API](#Shopware API)
+    - [Full Refunds](#Full-Refunds)
+    - [Partial Refunds](#Partial-Refunds)
 - [Logs](#Logs)
 - [Troubleshooting](#Troubleshooting)
 
@@ -60,7 +63,31 @@ and provide your Shopware order number along with the custom amount to refund:
 
 You should get immediate response if it worked, or what the problem was.
 
-> Please keep in mind, Mollie does not allow to do partial refunds with custom amounts on specific line item.
+> Please keep in mind, Mollie does not allow partial refunds with custom amounts on specific line item.
+> Thus, the Shopware plugin starts a refund of the underlying Mollie transaction, if paid and allowed to be refunded.
+> This means that your Mollie order might not show a refund, but the connected transaction shows everything.
+
+## Shopware API
+You can also trigger refunds by using the Shopware API.
+
+Please configure a user in the backend with API access, which will then be used to authenticate.
+
+Refunds can either be started as full refund or partial refund.
+
+### Full Refunds
+Use this URL and provide the Shopware order number to start a full refund for this order.
+
+```ruby 
+https://my-shop.domain/api/mollie/refund/order?number=(swOrderNumber)
+```
+
+### Partial Refunds
+Use this URL and provide the Shopware order number to start a partial refund with the provided amount for this order.
+```ruby 
+https://my-shop.domain/api/mollie/refund/order?number=(swOrderNumber)&amount=20.5
+```
+
+> Please keep in mind, Mollie does not allow partial refunds with custom amounts on specific line item.
 > Thus, the Shopware plugin starts a refund of the underlying Mollie transaction, if paid and allowed to be refunded.
 > This means that your Mollie order might not show a refund, but the connected transaction shows everything.
 
