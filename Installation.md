@@ -28,7 +28,7 @@ Either use the official Shopware Plugin store, or download a release, version or
 
 #### Github Installation
 You download a version from GitHub.
-Please use the attached ZIP files (Mollieshopware-vX.Y.Z.zip) from the list of available releases: [GitHub Releases](https://github.com/mollie/Shopware/releases).
+Please use the attached ZIP files (MollieShopware-vX.Y.Z.zip) from the list of available releases: [GitHub Releases](https://github.com/mollie/Shopware/releases).
 
 You can also grab any commit or branch you want to try - in this case you need to create your own ZIP file to upload
 it in the Shopware Backend, or just replace the existing files within the plugin directory.
