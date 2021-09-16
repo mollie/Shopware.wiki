@@ -6,15 +6,17 @@ These can be found in the details of a payment method.
 
 ## Shopware Settings
 
-### Name / Translation
+### Rename/Translate Payment Methods
 
 You can easily change the name and translation of your payment method using the Shopware features.
 
+Open the payment method in the Shopware backend.
 Use the `description` field in the payment method settings and change it to any other value.
 
 If you want to translate the payment method for sub shops or other languages, please use the globe icon and the 
 Shopware translation window next to the description field.
 
+[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/configuration/rename_method.png">]()
 
 
 ## Mollie Settings
