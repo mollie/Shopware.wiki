@@ -14,7 +14,7 @@ This is just an optional feature that you might not need. But if you do, please 
 | --- | --- | --- |
 | OPEN | OPEN | OPEN | 
 | PENDING | DELAYED | - | 
-| AUTHORIZED | AUTHORIZED | - | 
+| AUTHORIZED | AUTHORIZED (Payment has been ordered....) | - | 
 | PAID | PAID | COMPLETED | 
 | COMPLETED | PAID | COMPLETED | 
 | CANCELED | CANCELED | CANCELLED/REJECTED | 
