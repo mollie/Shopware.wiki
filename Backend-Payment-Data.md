@@ -1,7 +1,8 @@
 The order details window in the Shopware Backend has been extended to give you some insights in the Mollie data right from within Shopware.
 
 
-[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/backend/order-mollie-data.png>]()
+[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/backend/order-mollie-data.png">]()
+
 
 
 
