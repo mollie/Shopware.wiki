@@ -35,7 +35,7 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 ## Shopware Backend
 
 - [Mollie Order Data in Shopware](Backend-Payment-Data)
-- [Verify Order Status History](Backend-Order-History.md)
+- [Verify Order Status History](Backend-Order-History)
 
 ## Mixed
 

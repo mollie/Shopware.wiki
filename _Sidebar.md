@@ -38,7 +38,7 @@ Mollie Plugin
 ## Shopware Backend
 
 - [Mollie Order Data in Shopware](Backend-Payment-Data)
-- [Verify Order Status History](Backend-Order-History.md)
+- [Verify Order Status History](Backend-Order-History)
 
 ## Mixed
 
