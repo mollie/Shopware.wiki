@@ -57,8 +57,6 @@ Here is a list of developer features we provide.
 
 If you want to develop and contribute, please see also this page about installation, setup, dev tools and more: 
 https://github.com/mollie/Shopware/blob/master/CONTRIBUTING.md
-```
-
 
 
 - [Webhooks locally](Dev-Webhooks)
