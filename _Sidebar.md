@@ -35,6 +35,11 @@ Mollie Plugin
 - [SEPA Direct Debit](SEPA-Direct-Debit)
 - [SOFORT](SOFORT)
 
+## Shopware Backend
+
+- [Mollie Order Data in Shopware](Backend-Payment-Data)
+- [Verify Order Status History](Backend-Order-History.md)
+
 ## Mixed
 
 - [Commands](Commands)

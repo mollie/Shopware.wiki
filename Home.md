@@ -32,6 +32,11 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 - [SEPA Direct Debit](SEPA-Direct-Debit)
 - [SOFORT](SOFORT)
 
+## Shopware Backend
+
+- [Mollie Order Data in Shopware](Backend-Payment-Data)
+- [Verify Order Status History](Backend-Order-History.md)
+
 ## Mixed
 
 - [Commands](Commands)
