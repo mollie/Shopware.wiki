@@ -1,7 +1,7 @@
 Here you can find a list of known issues that we are aware of.
 
 
-### Warning, Mollie is paid but no order exists in Shopware for transaction xxxx
+### Warning, Mollie is paid but no order exists in Shopware for transaction xxxx (Fixed in 1.8.10)
 With the latest version 1.8.8 it could be that you might see this error in your logs.
 We don't know yet why this happens, but it's somehow related to a cache.
 
