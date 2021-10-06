@@ -49,3 +49,8 @@ When an order is expired, a notification is sent from Mollie to Shopware, which 
 a cancellation and other things that are configured in your plugin configuration.
 
 You can configure a custom value for a different sub shop by using the translation option next to the configuration field.
+
+
+### Bank Transfer Flow (only SEPA Bank Transfer)
+This allows you to either use the external Mollie payment page to finish the order, or send your customer directly to the Shopware finish page to avoid cart abandonment.
+Please read this guide to learn more about what to consider: [SEPA Bank Transfer](SEPA-Bank-Transfer)
