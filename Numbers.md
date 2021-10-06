@@ -12,7 +12,7 @@ Here is an overview with reasons why a transaction might have a certain number f
 
 | Mollie Transaction | Reason |
 | --- | --- |
-| Order 200028 | Mollie shows Shopware order number. Order in Shopware is created before the payment. No matter if transactions or orders are created | 
-| Order 1313124142142 | Mollie shows custom unique number. Order in Shopware is created after the payment. This is only if orders are also created on top of transactions in Mollie |
-| Transaction 1313124142142 | Mollie shows custom unique number. Order in Shopware is created after the payment. This is if only transactions are created in Mollie | 
+| Order 200028 | Mollie shows Shopware order number. The Shopware number is visible in both Transactions + Orders in Mollie for all orders that are either created BEFORE the payment, or all successful orders created AFTER the payment (starting with Mollie 1.8.10). | 
+| Order/Transaction 1313124142142 | Mollie shows custom unique number. Order in Shopware is created after the payment. This is only if orders are also created on top of transactions in Mollie |
+
 
