@@ -38,16 +38,18 @@ That approach of such export plugins is not correct, but reality.
 A well designed export plugin would allow you to only export orders with a defined order status or payment status.
 
 But still, a very very important benefit of this option is, that you always have the order in Shopware.
-Sometimes it can happen, that a customer closes his browser immediately after the payment and will never return to Shopware.
-Or even some payment methods, might not return the customer to the shop in some rare cases.
-In that case, there should not be a problem, because the order is already visible in the Shopware backend.
 
-The only thing that might happen is, that you find out that maybe something has been forgotten to handle in a business process.
+Sometimes it can happen, that a customer closes his browser immediately after the payment and will never return to Shopware.
+Or even some payment methods might not return the customer to the shop in some rare cases.
+
+In such scenarios, there should not be a problem, because the order is already visible in the Shopware backend.
+
+The only thing that might happen is, that you realize something has been forgotten to handle in a business process.
 But you can easily see and adjust the order in the Shopware backend, if even necessary.
 
 
 ### Pros
-* Safe option, to always have an existing order in Shopware, which is a huge and required thing
+* Safe option to always have an existing order in Shopware, which is a super important business requirement
 
 ### Cons
 * You might have gaps in order numbers due to the automatic cancellation of failed payments
@@ -63,6 +65,7 @@ If a customer places an order in your shop with this option, there won't be an o
 The customer is redirected to the Mollie page, where he pays for his products.
 
 Afterwards he will be redirected back from Mollie to Shopware.
+
 Shopware (or the Mollie plugin) will now verify the payment status.
 
 If the payment was successful, then a new Shopware order will be created along with other finalization steps that happen for both options (Before, After).
@@ -71,10 +74,11 @@ But if the payment fails, there will not be a Shopware order. Instead the custom
 where he could adjust his payment method, or simply retry it.
 
 While this is clearly a good thing to avoid gaps in order numbers, or automatic exports to other systems,
-it is major problem that it's not always 100% safe that the user will return.
+it is major problem, because it's not always 100% safe that a user will return after the payment.
 
 If the customer closes his browser after the payment, if the session of Shopware runs out, 
 or if the customer is somehow not redirected because of a rare scenario in a payment, then there will not be an order created in Shopware!
+
 The temporary Shopware order can still be found in the abandoned carts within the Shopware Backend (Marketing -> Analysis -> Cancellation Analysis).
 
 So this might only be a good choice, if you need slim and accurate orders within Shopware.
@@ -101,8 +105,9 @@ But this is where it gets complicated with Shopware.
 Mollie tries to stay as close as possible to the default behaviour of Shopware.
 This is a must have to avoid any side effects and other troubles in an eco system with lots of plugins and possible causes of errors.
 
-The default way to create an order can be called from developers.
-But deep down in that function that must be used, Shopware used a very tight coupling to the browser session.
+The default function to create an order can be called from all plugin developers.
+
+But deep down in that function, Shopware has a very tight coupling to the browser session.
 This means that it's only possible to create an order in that way, if it's executed within the session of the customer and his browser.
 That, on the other hand means, that it's not possible to use this from within a webhook.
 The webhooks work independent from the customers interaction and browser and does not know anything about him.
