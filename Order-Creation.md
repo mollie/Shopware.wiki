@@ -17,9 +17,8 @@ The main purpose of the order button is, to have a "binding order contract".
 This tells us that this approach makes totally sense.
 An order is placed, but only the payment needs to be done to finish it.
 
-As soon as the payment is made, the customer is redirected back to Shopware which finalizes a few things.
-This last step is important to finalize a few things, such as the order confirmation mails,
-but the required update of the payment status or order status is also done in the background by using Webhooks.
+As soon as the payment is made, the customer is redirected back to Shopware which finalizes a few things, such as the order confirmation mails.
+But the required update of the payment status or order status is also done in the background by using Webhooks.
 So this means, that the order is "completed" without any browser interaction of the customer.
 
 Also, everything from the Shopware order is already available to be passed on to the Mollie Dashboard, directly when creating the payment.
