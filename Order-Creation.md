@@ -142,18 +142,21 @@ There are different origins of this problem, and none of them is actually the fa
 Sessions just run out after a while, and in fact this can be configured in Shopware.
 If a customer has to search his credit card, and is idle a few minutes, then a short session time would expire and the problem would occur.
 
-But also if you have a garbage collector that always clears session, this might happen even though the time would still be fine.
+But also if you have a garbage collector that always clears sessions, this might happen even though the time would still be fine.
 
 After dealing with custom extensions of session expiration times, we figured out, that we just cannot fix problems that are
 completely out of our scope and a matter of hosting and Shopware configuration.
 
 So we strongly recommend the correct configuration of Shopware and also consider using "Create Order Before Payment" to be safe.
-If you want to read more technical details about Shopware 5 Session handling, please see this page: https://developers.shopware.com/sysadmins-guide/sessions/
+If you want to read more technical details about Shopware 5 Session handling, please see this page: https://developers.shopware.com/sysadmins-guide/sessions
 
 Nevertheless, there is one thing the Mollie plugin brings with it.
+
 In some circumstances a customer might switch browsers while paying for an order in a short amount of time (session still existing).
 Mobile payments with apps such as Paypal, iDEAL, might open your default browser after the payment, which might not be the one you have initially used for the checkout.
-So there are indeed legit ways, where a new browser is used to finalize the order.
+
+So there are indeed legit ways where a new browser is used to finalize the order.
+
 And a new browser means, new session and that means you are a completely anonymous visitors.
 How could Shopware then know that you can finish the order from "another users session"?
 For this case we have implemented a feature, so that browser switching works, as long as the session is still available in Shopware.
