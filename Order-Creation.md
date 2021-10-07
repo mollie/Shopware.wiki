@@ -111,14 +111,16 @@ But deep down in that function, Shopware has a very tight coupling to the browse
 
 This means that it's only possible to create an order, if it's executed within the session of the customer and his browser.
 That, on the other hand means, that it's not possible to use this from within a webhook.
+
 Webhooks work independent from the customer and his browser session, and does therefore not know anything about the customer session.
-So it's just as if an anonymous user without account or even basket, would need to finish the order from another user who is currently signed in.
+So it's just as if an anonymous user without account or even basket would need to finish the order from another user who is currently signed in.
 
 If you are now wondering, why don't we just fake the session, or build our own function to create an order.
 Then yes, you are right, that would be possible...at least in theory.
+
 But rebuilding that (as duplicate code) or just faking the session, would mean that a Shopware update could easily change something in the
 original code, and suddenly it's not working anymore. 
-Or maybe another plugin changes something in the session data, and suddenly you have wrong orders.
+Or maybe another plugin would change something in the session data, and suddenly you end up with wrong orders.
 
 Another solution would be to completely backup and save the session data in a separate table in the database.
 That would be a perfect option, because it means we could always finish an order from...yeah...everywhere.
