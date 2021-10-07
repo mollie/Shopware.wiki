@@ -11,10 +11,11 @@ The configuration can either be done within the plugin configuration, or separat
 
 This option is what we recommend to use if you want to go the "safe" way.
 
-When a customer orders something in your Shopware shop, then the order will be immediately created in Shopware as an "open" order, right before the redirec to Mollie happens.
+When a customer orders something in your Shopware shop, then the order will be immediately created in Shopware as an "open" order, right before the redirect to Mollie happens.
 
-The main purpose of the order button is, to have a "binding order contract". This tells us that this approach makes totally sense.
-The order is placed, but onl the payment needs to be done.
+The main purpose of the order button is, to have a "binding order contract". 
+This tells us that this approach makes totally sense.
+An order is placed, but only the payment needs to be done to finish it.
 
 As soon as the payment is made, the customer is redirected back to Shopware which finalizes a few things.
 The most important thing, that last step is important for a few things, such as the order confirmation mails,
