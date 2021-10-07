@@ -24,14 +24,17 @@ So this means, that the order is "completed" without any browser interaction of 
 Also, everything from the Shopware order is already available to be passed on to the Mollie Dashboard, directly when creating the payment.
 
 The problem with this approach is, that payments can fail.
+
 So when a user is coming back from Mollie with a failed payment, then the order will be automatically cancelled.
+
 This is by design no bad thing, actually quite correct.
 But Shopware has only 1 number range for orders (order number). There is no separate order number and invoice number.
-And that means, that you might have missing order numbers if you only consider "successful" payments.
+And that means, that you might have missing and skipped order numbers if you only consider "successful" payments in your accountings.
 
 Also, some plugins that export orders to ERP or goods management software, do unfortunately export those orders immediately.
 This means that orders will be exported, that might get cancelled a few moments later due to a failed payment.
 That approach of such export plugins is not correct, but reality.
+
 A well designed export plugin would allow you to only export orders with a defined order status or payment status.
 
 But still, a very very important benefit of this option is, that you always have the order in Shopware.
