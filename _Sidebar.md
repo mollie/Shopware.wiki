@@ -63,3 +63,4 @@ Mollie Plugin
 - [Troubleshooting](Troubleshooting)
 - [Support](Support)
 - [Known Issues](Known-Issues)
+- [Compatibility Issues](Compatibility-Issues)
