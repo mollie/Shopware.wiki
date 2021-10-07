@@ -160,6 +160,7 @@ So there are indeed legit ways where a new browser is used to finalize the order
 And a new browser means, new session and that means you are a completely anonymous visitors.
 
 How could Shopware then know that you can finish the order from "another users session"?
+
 For this case we have implemented a feature, so that browser switching works, as long as the session is still available in Shopware.
 
 With all this, please keep in mind, we are most of the time only talking about a handful out of lots of orders.
