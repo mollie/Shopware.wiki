@@ -39,6 +39,7 @@ See the general plugin configuration page for more.
 If you want to change it, simply set a custom value and save your settings.
 You can even configure a custom value for a different sub shop by using the translation option next to the configuration field.
 
+You can read more about this feature here: [Order Creation](Order-Creation)
 
 ### Order Expiration Date (Days)
 This allows you to specify how long an order should exist before it expires in case it gets not paid.

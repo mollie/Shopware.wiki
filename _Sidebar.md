@@ -14,6 +14,7 @@ Mollie Plugin
 - [Plugin Configuration](Plugin-Configuration)
 - [Payment Configuration](Payment-Configuration)
 - [Payment Methods](Payment-Methods)
+- [Order Creation](Order-Creation)
 - [Webhooks](Webhooks)
 
 ## Payment Methods
