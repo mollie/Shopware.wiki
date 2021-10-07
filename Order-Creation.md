@@ -164,3 +164,18 @@ How could Shopware then know that you can finish the order from "another users s
 For this case we have implemented a feature, so that browser switching works, as long as the session is still available in Shopware.
 
 With all this, please keep in mind, we are most of the time only talking about a handful out of lots of orders.
+
+
+
+## You can help us!
+
+You should now know why some things are the way they are.
+
+We would of course love to change things to be even better for you.
+
+Because Mollie is an ever evolving company that aims to bring more and more features for you as a merchant,
+we cannot completely focus on changing Shopware in the way it has been designed.
+
+If you have good ideas to improve the described workflow on this page, we are keen to hear it.
+
+Thank you
