@@ -111,7 +111,7 @@ But deep down in that function, Shopware has a very tight coupling to the browse
 
 This means that it's only possible to create an order, if it's executed within the session of the customer and his browser.
 That, on the other hand means, that it's not possible to use this from within a webhook.
-The webhooks work independent from the customers interaction and browser and does not know anything about him.
+Webhooks work independent from the customer and his browser session, and does therefore not know anything about the customer session.
 So it's just as if an anonymous user without account or even basket, would need to finish the order from another user who is currently signed in.
 
 If you are now wondering, why don't we just fake the session, or build our own function to create an order.
