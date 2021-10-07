@@ -124,7 +124,7 @@ Or maybe another plugin would change something in the session data, and suddenly
 
 Another solution would be to completely backup and save the session data in a separate table in the database.
 That would be a perfect option, because it means we could always finish an order from...yeah...everywhere.
-But this would lead possible to a huge amount of data which might cause some shops to break.
+But this would probably lead to a huge amount of data which might cause some shops to break.
 Though it might be the most likely one to consider.
 
 
