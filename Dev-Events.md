@@ -76,7 +76,7 @@ somehow need to use a different status.
         /** @var int $targetOrderStatus */
         $targetOrderStatus = $args->getReturn();
 
-        # set payment status to ID #4
+        # set order status to ID #4
         $args->setReturn(4);
     }
 ```
