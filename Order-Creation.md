@@ -105,10 +105,11 @@ But this is where it gets complicated with Shopware.
 Mollie tries to stay as close as possible to the default behaviour of Shopware.
 This is a must have to avoid any side effects and other troubles in an eco system with lots of plugins and possible causes of errors.
 
-The default function to create an order can be called from all plugin developers.
+The default function to create an order in Shopware can be used by all plugin developers.
 
 But deep down in that function, Shopware has a very tight coupling to the browser session.
-This means that it's only possible to create an order in that way, if it's executed within the session of the customer and his browser.
+
+This means that it's only possible to create an order, if it's executed within the session of the customer and his browser.
 That, on the other hand means, that it's not possible to use this from within a webhook.
 The webhooks work independent from the customers interaction and browser and does not know anything about him.
 So it's just as if an anonymous user without account or even basket, would need to finish the order from another user who is currently signed in.
