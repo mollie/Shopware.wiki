@@ -109,11 +109,12 @@ To verify that everything is correct from your side, please open the Transaction
 
 ### Refund with Discounts and Promotions
 Shopware creates a separate line item for cart discounts.
-This means that your discount will not be considered if you do a partial only on a product line item.
 
-The amount to be refunded does also somehow depend on what you, as a merchant, prefer in that situation.
-So let's imagine "buy 3 same t-shirts and get 1 FREE". The customer then returns 1 item - what would you refund - 1 full price, 1/3rd price or NOTHING?
+This means that your discount will not be considered if you do a partial refund only on a single product line item.
 
-The only solution is to do a refund with a custom amount that you as a merchant approves.
+The amount to be refunded does also somehow depend on what you, as a merchant, prefer in that situation. So let's imagine "buy 3 same t-shirts and get 1 FREE". The customer then returns 1 item - what would you refund - 1 full price, 1/3rd price or NOTHING?
+
+The only solution is to do a refund with a custom amount that you, as a merchant, can approve and use.
+
 
 At the moment this can only be done with a CLI command or directly in the Mollie Dashboard.
