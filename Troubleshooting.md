@@ -7,6 +7,7 @@ Let us know, if anything is missing!
 - [Payment Methods](#Payment-Methods)
     - [Method not existing in Shopware](#Method-not-existing-in-Shopware)
 - [Orders](#Orders)
+    - [Order cannot be created - SQL Error](#Order-cannot-be-created-sql-error)
     - [Order cannot be marked as shipped](#Order-cannot-be-marked-as-shipped)
     - [Order is refunded but stays paid](#Order-is-refunded-but-stays-paid)
 
@@ -58,3 +59,31 @@ With one of the recent changes in Mollie, the process of a refund takes a bit.
 So if you start a refund, it's not automatically refunded and thus appears as "paid" in Shopware.
 Once the refund is complete, it will be automatically updated in Shopware using webhook notifications.
 You can open the transaction in the Mollie dashboard to see if a refund is in process.
+
+
+### Order cannot be created - SQL Error
+After an update of the plugin, your orders might not work anymore, if not done correctly.
+
+If that is the case, then it might be that new columns have been added to the database.
+
+This leads to a very long SQL Error in the Shopware/Mollie logs. The last part of this error should show something like "Column not found".
+
+This is a sample of such an error.
+
+```ruby
+An exception occurred while executing 'SELECT m0_.id AS ……. ?' with params [\"mollie_klarnapaylater\"]:\n\nSQLSTATE[42S22]: Column not found: 1054 Unknown column 'm0_.bank_transfer_flow' in 'field list'"
+```
+
+If that is happening to you, don't worry. You just need to clear your caches!
+
+Every now and then, plugins might add new columns to the database for various features.
+Mollie, as well as other plugins, go with the usual procedure of doing such a thing in Shopware.
+This however requires that the caches have to be completely cleaned, so that Shopware is aware of the new columns.
+
+If it is still not working, please see if the field exists in your database.
+This is usually in one of the tables that start with "mol_".
+The field name and table should be readable from the error message.
+
+If the field is existing, then it has to be the caches.
+If it's not existing, please let us know, then it seems as if something went wrong during the updates.
+
