@@ -7,7 +7,7 @@ Let us know, if anything is missing!
 - [Payment Methods](#Payment-Methods)
     - [Method not existing in Shopware](#Method-not-existing-in-Shopware)
 - [Orders](#Orders)
-    - [Order cannot be created - SQL Error](#Order-cannot-be-created-sql-error)
+    - [Order cannot be created - SQL Error](#order-cannot-be-created---sql-error)
     - [Order cannot be marked as shipped](#Order-cannot-be-marked-as-shipped)
     - [Order is refunded but stays paid](#Order-is-refunded-but-stays-paid)
 
