@@ -12,7 +12,7 @@ Here is an overview with reasons why a transaction might have a certain number f
 
 | Mollie Transaction | Reason |
 | --- | --- |
-| Order 200028 | Mollie shows Shopware order number. The Shopware number is visible in both Transactions + Orders in Mollie for all orders that are either created BEFORE the payment, or all successful orders created AFTER the payment (starting with Mollie 1.8.10). | 
-| Order/Transaction 1313124142142 | Mollie shows custom unique number. Order in Shopware is created after the payment. This is only if orders are also created on top of transactions in Mollie |
+| Order/Transaction 200028 | Mollie shows Shopware order number. Before v1.8.10 this did only apply on orders being created before the payment. | 
+| Order/Transaction 1313124142142 | Mollie shows custom unique number. When creating the Mollie payment, the Shopware order is not yet existing, thus a unique identifier is used. Once the payment is complete, both order and trnasaction labels are updated to show the Shopware order number. Only failed/expired/cancelled payments might stick with the temporary number. |
 
 
