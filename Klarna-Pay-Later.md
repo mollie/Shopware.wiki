@@ -4,6 +4,9 @@
 
 Klarna Pay Later allows your customers to order in your shop, and pay the amount later.
 
+Though, this payment works exactly like "Pay Now", it can help your customers to easily decide
+when to pay for their order, directly when selecting a payment method.
+
 
 - [Configuration](#Configuration)
 - [Workflow](#Workflow)
