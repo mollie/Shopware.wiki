@@ -1,6 +1,13 @@
 Here you can find a list of known issues that we are aware of.
 
 
+
+### Order Confirmation Mail not send in combination with Advanced Promotions
+In rare scenarios it could happen that the promotion suite generates an invalid data
+which causes the plugin to fail when sending an order confirmation mail.
+Please see this page: [Compatibility Issues](Compatibility-Issues)
+
+
 ### Warning, Mollie is paid but no order exists in Shopware for transaction xxxx (Fixed in 1.8.10)
 With the latest version 1.8.8 it could be that you might see this error in your logs.
 We don't know yet why this happens, but it's somehow related to a cache.
