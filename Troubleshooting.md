@@ -87,3 +87,13 @@ The field name and table should be readable from the error message.
 If the field is existing, then it has to be the caches.
 If it's not existing, please let us know, then it seems as if something went wrong during the updates.
 
+
+
+## Weird behaviour with sessions and checkout flows due to caching
+
+If you're using [LiteSpeed Cache](https://www.litespeedtech.com/products/cache-plugins/shopware-acceleration) for Shopware, 
+please make sure that you add `/Mollie` to the list of No-Cache URL paths in the Cache Plugin configuration. 
+That way you make sure that Mollie's responses and redirects always result in a full update and no responses or 
+status changes are cached in the LiteSpeed layer. 
+
+The impact on performance should be minimal, as we try to keep the operations on the `/Mollie` endpoints as lean as possible.
