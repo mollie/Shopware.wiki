@@ -10,6 +10,7 @@ Let us know, if anything is missing!
     - [Order cannot be created - SQL Error](#order-cannot-be-created---sql-error)
     - [Order cannot be marked as shipped](#Order-cannot-be-marked-as-shipped)
     - [Order is refunded but stays paid](#Order-is-refunded-but-stays-paid)
+    - [Weird behaviour with sessions and checkout flows due to caching](#weird-behaviour-with-sessions-and-checkout-flows-due-to-caching)
 
 
 
