@@ -70,6 +70,14 @@ Apple Pay Direct is integrated like every other payment method in Shopware.
 So you can set anything you would also configure for other payments.
 
 
+#### Domain Verification File
+To have Apple Pay Direct working properly, your server needs to have a downloaded domain verification file for Apple.
+This is all done automatically by the Mollie plugin.
+There should be a file existing in the folder `./public/.well-known/`. This file needs to be publicily available (for Apple).
+
+If your file isn't existing, or if you might want to update it (in case Mollie changed it), you can use the available CLI command to do this.
+Please see our [Commands](Commands) page for more.
+
 
 #### Shipping Method
 If you decide to assign different shipping methods and costs, the Apple Pay sheet will automatically
@@ -94,6 +102,10 @@ The Apple Pay button is now removed from the places you have selected.
 
 [<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/img/applepay_direct/display-restrictions.png">]()
 
+
+#### Required Phone Numbers
+If you Shopware shop is configured to require phone numbers for registrations, then Apple Pay Direct will automatically
+consider this and also require a phone number within the Apple Pay payment sheet.
 
 
 
@@ -167,3 +179,16 @@ It could be that a payment might not work. You might even get a weird error in y
 This could mean the card that is used for Apple Pay is currently not supported by Mollie due to some encryption methods.
 That might involve cards issued by N26, or other.
 In this case, please contact the Mollie support, they can see what happens.
+
+
+#### Domain Validation not working
+If you get a weird problem about Apple not being able to verify your domain, then please make sure if the domain verification file
+is existing in the folder `./public/.well-known` and can be opened in your browser with HTTP Status Code 200.
+It will be automatically downloaded when installing the plugin, but you can also do this manually with the CLI command that downloads
+the latest file to your server.
+
+Please see our [Commands](Commands) page for more.
+
+> Please note, even if you have the file existing, downloading it again might still solve the problem.
+> If Mollie changes the verification file, you might need to update it too on your server.
+> 

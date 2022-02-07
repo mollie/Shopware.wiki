@@ -38,17 +38,19 @@ Mollie Plugin
 - [SEPA Bank Transfer](SEPA-Bank-Transfer)
 - [SEPA Direct Debit](SEPA-Direct-Debit)
 - [SOFORT](SOFORT)
+- [Voucher](Voucher) 
 
-## Shopware Backend
+## Order Management
 
 - [Mollie Order Data in Shopware](Backend-Payment-Data)
 - [Verify Order Status History](Backend-Order-History)
+- [Shipments](Shipments)
+- [Refunds](Refunds)
+
 
 ## Mixed
 
 - [Commands](Commands)
-- [Shipments](Shipments)
-- [Refunds](Refunds)
 - [Stock](Stock)
 - [Numbers](Numbers)
 - [Status Transitions](Status-Transitions)
