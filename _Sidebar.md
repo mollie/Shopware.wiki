@@ -39,6 +39,7 @@ Mollie Plugin
 - [SEPA Direct Debit](SEPA-Direct-Debit)
 - [SOFORT](SOFORT)
 - [Voucher](Voucher) 
+- [in3](IN3) 
 
 ## Order Management
 

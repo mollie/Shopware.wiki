@@ -44,7 +44,8 @@ Here we will guide you through the need to knows about the plugin for Shopware 5
 - [SEPA Bank Transfer](SEPA-Bank-Transfer)
 - [SEPA Direct Debit](SEPA-Direct-Debit)
 - [SOFORT](SOFORT)
-- [Voucher](Voucher) 
+- [Voucher](Voucher)
+- [in3](IN3)
 
 
 ## Order Management
