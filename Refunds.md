@@ -1,7 +1,7 @@
 
 - [Shopware Backend](#Shopware-Backend)
-    - [Full Refunds](#Full-Refunds)
-    - [Partial Refunds](#Partial-Refunds)
+    - [Full/Partial Refunds](#fullpartial-amount-refunds)
+    - [Partial Item Refunds](#partial-item-refunds)
 - [CLI Command](#CLI-Command)
     - [Full Refunds](#Full-Refunds)
     - [Partial Refunds](#Partial-Refunds)
@@ -19,15 +19,16 @@ If you want to start a refund from the Shopware Backend, please follow these ste
 
 
 
-### Full Refunds
+### Full/Partial Amount Refunds
 You can easily refund a complete order as soon as it has been marked as "completed" or "shipped".
 
-Open the orders list in the Shopware Backend. Orders that can be refunded will have a icon in the Mollie Actions column that says "Refund Order" when you hover it.
+Open the orders list in the Shopware Backend. 
+Orders that can be refunded will have an icon in the Mollie Actions column that says "Refund Order" when you hover it.
 
-Confirm the refund and you're done.
+Confirm the refund by setting either the full or a partial amount and you're done.
 
 
-### Partial Refunds
+### Partial Item Refunds
 The Shopware Backend allows you to do partial refunds only on payments that have an order in Mollie. If you only create transactions due to your plugin configuration, this might not be possible at the moment. However, Klarna should always work.
 
 See the orders list in the Shopware Backend and open the details of the order you want to refund. In the window of the order, select the "positions" tab.
