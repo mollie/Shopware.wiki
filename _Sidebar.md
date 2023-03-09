@@ -23,6 +23,7 @@ Mollie Plugin
 - [Apple Pay Direct](Apple-Pay-Direct)
 - [Bancontact](Bancontact)
 - [Belfius](Belfius)
+- [Billie](Billie)
 - [Credit Card](Credit-Card)
 - [EPS](EPS)
 - [Giropay](Giropay)
